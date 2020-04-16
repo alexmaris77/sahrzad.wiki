@@ -1,6 +1,6 @@
 There is a huge diaspora of Indian people in the United Arab Emirates. Sure, all of them are looking for a simple and secure solution to unblock Hotstar in UAE. There are many ways to do this. Some people use VPN for Hotstar outside India. But there is a much better and cheaper option to watch Hotstar in UAE Dubai and others countries. Read below and you will be surprised.
 Many people heard about VPN for changing IP, but not many know about SMART DNS. This is a service, that changes IP address of your device and lets you access Hotstar, Star Sports and other blocked content from the UAE, Saudi Arabia, Oman, Pakistan, USA, Canada, Australia and any other country.
-GET YOUR AEROSHIELD SMART DNS FREE TRIAL.
+GET YOUR [AEROSHIELD](https://aeroshield.me/how-to-watch-hotstar-outside-india/) SMART DNS FREE TRIAL.
 It is easy to SETUP Smart DNS on your device. Please review setup instructions HERE.
 
 Most popular queries regarding Hotstar in Dubai UAE
@@ -24,7 +24,7 @@ You can setup Smart DNS directly on your TV or smart phone.
 5. Use Hotstar from UAE with no issues.
 Using Smart DNS to watch Hotstar or Star Sports from UAE is safe and super easy.
 GET YOUR SMART DNS FREE TRIAL right now and enjoy your favorite videos.
-Staying at home is highly important now during quarantine.
+Staying at home is highly important now during the quarantine.
 So, please stay at home!
 Many people report about some problems with Hotstar in UAE
 
